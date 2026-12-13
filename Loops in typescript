@@ -1,0 +1,29 @@
+let englishNames=["john","Peter","smith"];
+
+//normal for loop
+for(let i=0;i<englishNames.length;i++)
+{
+    console.log(englishNames[i]);
+}
+
+//for in loop
+for(let i in englishNames )
+{
+    console.log(englishNames[i]);
+}
+//when you want to traverse ENTIRE ARRAY, you can use for in/of/each loop
+//any other modification you need to use standard for loop
+
+//for of loop
+for(let i of englishNames)
+{
+    console.log(i);
+}
+
+//for each loop
+englishNames.forEach(function (value, index)
+{
+    console.log(value, index);
+}
+)
+
